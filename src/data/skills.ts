@@ -16,6 +16,7 @@ export const skills: SkillGroup[] = [
   {
     title: { hu: 'AI-asszisztált fejlesztés', en: 'AI-Assisted Development' },
     badges: [
+      { label: 'Claude Code', core: true },
       { label: { hu: 'Spec-driven fejlesztés', en: 'Spec-driven development' }, core: true },
     ],
   },
