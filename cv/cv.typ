@@ -7,7 +7,7 @@
 
 // Színek és betűtípusok (a docx forrás alapján)
 #let ink = rgb("1F2429")
-#let accent = rgb("33475B")
+#let accent = rgb("0F6E56")
 #let muted = rgb("5B6470")
 #let panel = rgb("F2F4F5")
 #let rule = rgb("D8DCDF")
