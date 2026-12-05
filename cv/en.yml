@@ -1,0 +1,99 @@
+# Angol önéletrajz tartalma. A kinézetet a cv.typ adja, ide csak szöveg kerül.
+lang: en
+name: Tamás Szarvas
+role: Senior Symfony Engineer · PHP/Symfony · React · Flutter
+
+labels:
+  contact: Contact
+  skills: Skills
+  languages: Languages
+  profile: Profile
+  experience: Experience
+  projects: Selected Projects
+  education: Education
+
+contact:
+  - Budapest, Hungary
+  - +36 30 811 3122
+  - contact@tamasszarvas.me
+  - linkedin.com/in/tszarvas
+  - github.com/tszarvas
+
+skills:
+  - title: Backend
+    items: PHP 5.4–8.5, Symfony 2.7–8.0, Ibexa DXP / eZ Publish 5+, API Platform, Sulu
+  - title: AI-Assisted Development
+    items: Claude Code, Spec-driven development
+  - title: Frontend
+    items: Twig, Webpack (Symfony Encore), React (Symfony UX), TypeScript, Vanilla JS, jQuery, Bootstrap / SCSS
+  - title: Mobile
+    items: Flutter, BLoC
+  - title: Database
+    items: MySQL / MariaDB, Doctrine ORM
+  - title: DevOps
+    items: Docker, DDEV, Linux, Platform.sh / Upsun, GitLab CI/CD
+  - title: Other
+    items: Solr, Fastly, n8n, Figma (Dev Mode, design-to-code)
+
+languages:
+  - "Hungarian: Native"
+  - "English: Professional working proficiency (stronger written than spoken)"
+
+profile: >-
+  Senior Backend Engineer & Symfony Specialist with 10+ years of experience,
+  primarily built around high-performance web applications in agency
+  environments. In recent years, I expanded into React and Flutter, bringing a
+  strong full-stack vision and working across the entire stack when needed.
+
+experience:
+  - title: Senior Web Developer — Webtown
+    meta: [Dec 2017 – Jul 2026, Budapest, Full-time]
+    text: >-
+      Worked as a senior backend engineer on a portfolio of about a dozen client
+      applications built on PHP and Symfony, ranging from greenfield projects to
+      high-scale legacy platforms. Was responsible for architecture design,
+      database schema planning, and modernizing existing codebases within an
+      agile team. Over time, complemented this with React and Flutter to bridge
+      development gaps when needed.
+  - title: Web Developer / Web Software Engineer — Bemind
+    meta: [Nov 2014 – Oct 2017 (2 yrs 11 mos), Veszprém, Internship → Full-time]
+    text: >-
+      Started with core PHP and WordPress-based web development, which made up
+      the majority of my tenure. Over time, successfully transitioned into
+      modern, object-oriented development as the company began adopting the
+      Symfony framework.
+  - title: Early Career — University of Pannonia
+    meta: [2013–2016, Veszprém]
+    text: >-
+      Gained initial professional experience during my university years —
+      developing a JavaScript-based workflow editor during a faculty internship,
+      and maintaining a student sports-performance tracking application under a
+      separate contract.
+
+projects:
+  - title: Race Registration Platform
+    text: >-
+      A recurring custom contract running since 2022, expanding with new
+      business requirements every year. Covers the complete registration portal,
+      online payment integration, and backoffice support — native Symfony, with
+      a strong product-driven mindset and long-term architectural planning.
+    tags: [PHP, Symfony, online payment]
+  - title: Saudipedia — Enterprise Content Platform
+    text: >-
+      A multi-layered enterprise project: custom Ibexa DXP-based CMS development
+      and migrating 30,000+ multilingual articles from an undocumented legacy
+      database dump, reconstructing the entire data structure and content
+      relationships from scratch. Also includes a React/Flutter-based mobile
+      companion app currently in beta.
+    tags: [PHP, Symfony, Ibexa DXP, n8n, React/Flutter (beta)]
+  - title: Student Sports Performance Tracking Platform
+    text: >-
+      A student sports-performance tracking application originally written in
+      native PHP, later fully modernized under a dedicated contract —
+      systematically migrating and rewriting the legacy codebase into a modern
+      Symfony architecture, ensuring data continuity and system stability.
+    tags: [PHP, Symfony, Legacy Migration, Database Refactoring]
+
+education:
+  - title: Computer Science Engineering (Programtervező informatikus) — University of Pannonia, Veszprém
+    meta: [2010–2015, Coursework completed (no degree conferred)]

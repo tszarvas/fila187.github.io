@@ -30,7 +30,7 @@ There is no test suite or linter.
 - `src/i18n/ui.ts`: UI strings and locale helpers
 - `src/data/`: typed `{ hu, en }` content (about, skills, experience, projects)
 - `src/styles/global.css`: styles keyed on `data-theme`
-- `public/`: favicons, OG image, `robots.txt`, `CNAME` and the CV PDFs (regenerated and committed manually)
+- `public/`: favicons, OG image, `robots.txt`, `CNAME` and the CV PDFs (built from `cv/` with `npm run cv`, committed)
 
 Project rules for contributors and Claude Code are in [`CLAUDE.md`](CLAUDE.md) and `.claude/rules/`.
 

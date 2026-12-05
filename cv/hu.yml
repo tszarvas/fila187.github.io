@@ -1,0 +1,99 @@
+# Magyar önéletrajz tartalma. A kinézetet a cv.typ adja, ide csak szöveg kerül.
+lang: hu
+name: Szarvas Tamás
+role: Senior Symfony Fejlesztő · PHP/Symfony · React · Flutter
+
+labels:
+  contact: Kontakt
+  skills: Készségek
+  languages: Nyelvtudás
+  profile: Profil
+  experience: Szakmai tapasztalat
+  projects: Kiemelt projektek
+  education: Végzettség
+
+contact:
+  - Budapest, Magyarország
+  - +36 30 811 3122
+  - contact@tamasszarvas.me
+  - linkedin.com/in/tszarvas
+  - github.com/tszarvas
+
+skills:
+  - title: Backend
+    items: PHP 5.4–8.5, Symfony 2.7–8.0, Ibexa DXP / eZ Publish 5+, API Platform, Sulu
+  - title: AI-asszisztált fejlesztés
+    items: Claude Code, Spec-driven fejlesztés
+  - title: Frontend
+    items: Twig, Webpack (Symfony Encore), React (Symfony UX), TypeScript, Vanilla JS, jQuery, Bootstrap / SCSS
+  - title: Mobil
+    items: Flutter, BLoC
+  - title: Adatbázis
+    items: MySQL / MariaDB, Doctrine ORM
+  - title: DevOps
+    items: Docker, DDEV, Linux, Platform.sh / Upsun, GitLab CI/CD
+  - title: Egyéb
+    items: Solr, Fastly, n8n, Figma (Dev Mode, design-to-code)
+
+languages:
+  - "Magyar: anyanyelv"
+  - "Angol: szakmai szinten (írásban erősebb, mint szóban)"
+
+profile: >-
+  Senior Backend Fejlesztő és Symfony Specialista vagyok, 10+ év tapasztalattal,
+  alapvetően komplex, nagyvállalati webalkalmazások fejlesztésében, ügynökségi
+  környezetben. Az utóbbi években React és Flutter irányba is kiterjesztettem a
+  tudásomat, erős full-stack látásmóddal dolgozva a teljes stacken, ha a
+  projekt ezt igényli.
+
+experience:
+  - title: Senior Web Developer — Webtown
+    meta: [2017. december – 2026. július, Budapest, Full-time]
+    text: >-
+      Senior backend fejlesztőként dolgoztam egy tucatnyi ügyfélprojektből álló
+      portfólión PHP és Symfony alapokon, zöldmezős projektektől legacy
+      platformokig. Feladatkörömbe tartozott az architektúra tervezése,
+      adatbázis-sémák kialakítása és kódbázisok modernizálása agilis csapaton
+      belül. Az idő előrehaladtával React és Flutter ismeretekkel egészítettem
+      ki a tudásomat, hogy áthidaljam a fejlesztési szakadékokat.
+  - title: Web Developer / Web Software Engineer — Bemind
+    meta: [2014. november – 2017. október (2 év 11 hónap), Veszprém, Gyakornokból full-time]
+    text: >-
+      Natív PHP és WordPress fejlesztéssel kezdtem, ami időm nagy részét
+      kitette. Idővel átléptem a modern, objektumorientált fejlesztés világába,
+      ahogy a cég bevezette a Symfony keretrendszert.
+  - title: Korai karrier — Pannon Egyetem
+    meta: [2013–2016, Veszprém]
+    text: >-
+      Egyetemi éveim alatt szereztem az első szakmai tapasztalataimat — kari
+      gyakornokként JavaScript-alapú munkafolyamat-szerkesztő fejlesztésében,
+      valamint külön megbízásban a hallgatói sportteljesítmény-nyilvántartó
+      karbantartásában vettem részt.
+
+projects:
+  - title: Futóverseny nevezési platform
+    text: >-
+      2022 óta futó, visszatérő egyedi megbízás, amely minden évben új
+      igényekkel bővül. Magában foglalja a nevezési felületet, az online
+      fizetést és a backoffice-t — tiszta Symfony alapú fejlesztés, erős
+      termékszemlélettel és hosszú távú tervezéssel.
+    tags: [PHP, Symfony, online fizetés]
+  - title: Saudipedia — Enterprise Content Platform
+    text: >-
+      Többrétegű nagyvállalati projekt: egyedi Ibexa DXP-alapú CMS fejlesztése,
+      valamint 30 000+ többnyelvű cikk migrálása dokumentáció nélküli
+      legacy adatbázisból, az adatszerkezet és tartalmi kapcsolatok nulláról
+      történő rekonstruálásával. Emellett React/Flutter alapú mobil companion
+      app is készül.
+    tags: [PHP, Symfony, Ibexa DXP, n8n, React/Flutter (béta)]
+  - title: Hallgatói sportteljesítmény-nyilvántartó
+    text: >-
+      Eredetileg natív PHP-ban írt sportteljesítmény-követő alkalmazás, egy
+      későbbi megbízás keretében modernizálva — a legacy kódbázist
+      átmigráltam és újraírtam modern Symfony architektúrára, garantálva az
+      adatok folytonosságát és a rendszer stabilitását.
+    tags: [PHP, Symfony, Legacy Migration, Database Refactoring]
+
+education:
+  - title: Programtervező informatikus — Pannon Egyetem, Veszprém
+    meta: [2010–2015, Abszolutórium]

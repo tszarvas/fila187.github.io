@@ -9,7 +9,8 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
-    "check": "astro check"
+    "check": "astro check",
+    "cv": "typst compile --input lang=hu cv/cv.typ public/cv-szarvas-tamas-hu.pdf && typst compile --input lang=en cv/cv.typ public/cv-szarvas-tamas-en.pdf"
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.7.4",

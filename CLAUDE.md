@@ -15,6 +15,7 @@ There is no test suite or linter. `npm run check` (`astro check`) is the type ch
 - `npm run build`: build to `dist/`
 - `npm run preview`: serve `dist/`
 - `npm run check`: type check
+- `npm run cv`: rebuild both CV PDFs from `cv/` into `public/` (needs `typst`)
 
 Deploying means pushing to `master`. The GitHub Actions workflow `.github/workflows/deploy.yml` builds and publishes `dist/` to Pages. Other branches only build, they never deploy.
 
@@ -26,7 +27,8 @@ Deploying means pushing to `master`. The GitHub Actions workflow `.github/workfl
 - `src/i18n/ui.ts`: UI strings, `useTranslations`, locale URL helpers
 - `src/data/*.ts`: typed `{ hu, en }` content (about, skills, experience, projects)
 - `src/styles/global.css`: styles keyed on `data-theme`
-- `public/`: favicons, `og-image-v2.png`, `robots.txt`, `CNAME` and the CV PDFs (regenerated and committed manually, not built from this repo)
+- `cv/`: Typst source of the CV PDFs: `cv.typ` (layout), `hu.yml` / `en.yml` (content). Needs `typst` and the Manrope and JetBrains Mono fonts installed
+- `public/`: favicons, `og-image-v2.png`, `robots.txt`, `CNAME` and the CV PDFs (built from `cv/` with `npm run cv` and committed; not part of the Astro build)
 
 ## Invariants
 
