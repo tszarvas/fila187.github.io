@@ -41,7 +41,7 @@ export const whatIDo: Offer[] = [
       hu: 'Élő rendszerek átvétele és továbbfejlesztése, ahogy az üzleti igények változnak.',
       en: 'Taking over and evolving live systems that keep changing with the business.',
     },
-    tags: [{ label: 'PHP 5.4–8.5' }, { label: 'Symfony 2.7–8.0' }],
+    tags: [{ label: 'PHP 5.4–8.5' }, { label: 'Symfony 2.7–8.2' }],
   },
   {
     title: {

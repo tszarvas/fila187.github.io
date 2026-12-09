@@ -21,7 +21,7 @@ contact:
 
 skills:
   - title: Backend
-    items: PHP 5.4–8.5, Symfony 2.7–8.0, Ibexa DXP / eZ Publish 5+, API Platform, Sulu
+    items: PHP 5.4–8.5, Symfony 2.7–8.2, Ibexa DXP / eZ Publish 5+, API Platform, Sulu
   - title: AI-asszisztált fejlesztés
     items: Claude Code, Spec-driven fejlesztés
   - title: Frontend

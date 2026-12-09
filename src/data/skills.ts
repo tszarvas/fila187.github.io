@@ -8,7 +8,7 @@ export const skills: SkillGroup[] = [
     title: 'Backend',
     badges: [
       { label: 'PHP 5.4–8.5', core: true },
-      { label: 'Symfony 2.7–8.0', core: true },
+      { label: 'Symfony 2.7–8.2', core: true },
       { label: 'Ibexa DXP / eZ Publish 5+', core: true },
       { label: 'API Platform' },
       { label: 'Sulu' },
