@@ -85,9 +85,9 @@ projects:
       Többrétegű nagyvállalati projekt: egyedi Ibexa DXP-alapú CMS fejlesztése,
       valamint 30 000+ többnyelvű cikk migrálása dokumentáció nélküli
       legacy adatbázisból, az adatszerkezet és tartalmi kapcsolatok nulláról
-      történő rekonstruálásával. Emellett React/Flutter alapú mobil companion
-      app is készül.
-    tags: [PHP, Symfony, Ibexa DXP, n8n, React/Flutter (béta)]
+      történő rekonstruálásával. Emellett részt vettem egy React/Flutter alapú
+      mobil companion app fejlesztésében.
+    tags: [PHP, Symfony, Ibexa DXP, n8n, React/Flutter]
   - title: Hallgatói sportteljesítmény-nyilvántartó
     meta: [egyetemi megbízás, modernizálás 2019]
     text: >-

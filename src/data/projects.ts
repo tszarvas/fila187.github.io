@@ -30,15 +30,15 @@ export const projects: Project[] = [
     context: { hu: 'ügyfélprojekt', en: 'client project' },
     featured: true,
     description: {
-      hu: 'Többrétegű nagyvállalati projekt: egyedi Ibexa DXP-alapú CMS platform fejlesztése, valamint több mint 30 000 többnyelvű cikk (a teljes fordításokkal együtt) migrálása egy dokumentáció nélküli, legacy adatbázis-dumpból. A feladat során a nulláról rekonstruáltam az adatszerkezetet és a tartalmi kapcsolatokat. A platformhoz egy React/Flutter alapú mobil companion app is fejlesztés alatt áll.',
-      en: 'A multi-layered enterprise project involving custom Ibexa DXP-based CMS development and the complex migration of 30,000+ multilingual articles from an undocumented legacy database dump. Successfully reconstructed the entire data structure and content relationships from scratch. The platform also includes a React/Flutter-based mobile companion app currently in beta.',
+      hu: 'Többrétegű nagyvállalati projekt: egyedi Ibexa DXP-alapú CMS platform fejlesztése, valamint több mint 30 000 többnyelvű cikk (a teljes fordításokkal együtt) migrálása egy dokumentáció nélküli, legacy adatbázis-dumpból. A feladat során a nulláról rekonstruáltam az adatszerkezetet és a tartalmi kapcsolatokat. A platformhoz egy React/Flutter alapú mobil companion app fejlesztésében is részt vettem.',
+      en: 'A multi-layered enterprise project involving custom Ibexa DXP-based CMS development and the complex migration of 30,000+ multilingual articles from an undocumented legacy database dump. Successfully reconstructed the entire data structure and content relationships from scratch. I also worked on a React/Flutter-based mobile companion app for the platform.',
     },
     tags: [
       { label: 'PHP', variant: 'core' },
       { label: 'Symfony', variant: 'core' },
       { label: 'Ibexa DXP', variant: 'core' },
       { label: 'n8n' },
-      { label: 'React / Flutter · beta', variant: 'beta' },
+      { label: 'React / Flutter' },
     ],
   },
   {

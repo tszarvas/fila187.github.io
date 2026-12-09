@@ -85,8 +85,8 @@ projects:
       A multi-layered enterprise project: custom Ibexa DXP-based CMS development
       and migrating 30,000+ multilingual articles from an undocumented legacy
       database dump, reconstructing the data structure and content relationships
-      from scratch. Includes a React/Flutter mobile companion app (beta).
-    tags: [PHP, Symfony, Ibexa DXP, n8n, React/Flutter (beta)]
+      from scratch. Also worked on a React/Flutter mobile companion app.
+    tags: [PHP, Symfony, Ibexa DXP, n8n, React/Flutter]
   - title: Student Sports Performance Tracking Platform
     meta: [university contract, modernized 2019]
     text: >-
