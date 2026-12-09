@@ -1,0 +1,30 @@
+---
+import { whatIDo } from '../data/whatIDo';
+import { localize, useTranslations, type Lang } from '../i18n/ui';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const t = useTranslations(lang);
+---
+
+<section id="what-i-do">
+  <h2>{t('whatIDo.title')}</h2>
+  <div class="cards cols-2">
+    {
+      whatIDo.map((item) => (
+        <div class="card">
+          <h3>{localize(item.title, lang)}</h3>
+          <p>{item.description[lang]}</p>
+          <div class="tags">
+            {item.tags.map((tag) => (
+              <span class:list={['tag', tag.variant]}>{localize(tag.label, lang)}</span>
+            ))}
+          </div>
+        </div>
+      ))
+    }
+  </div>
+</section>

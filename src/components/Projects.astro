@@ -16,6 +16,7 @@ const t = useTranslations(lang);
     {
       projects.map((project) => (
         <div class:list={['card', { featured: project.featured }]}>
+          <p class="context">{project.context[lang]}</p>
           <h3>{localize(project.title, lang)}</h3>
           <p>{project.description[lang]}</p>
           <div class="tags">

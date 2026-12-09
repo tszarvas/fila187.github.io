@@ -99,6 +99,8 @@
   main-heading(d.labels.projects)
   for (i, p) in d.projects.enumerate() {
     entry-title(p.title, first: i == 0)
+    // Opcionális kontextus-sor (megbízás típusa, év), mint a tapasztalatoknál
+    if "meta" in p { gap(after: 2.5pt, meta-line(p.meta)) }
     gap(after: 1pt, nb(p.text))
     gap(after: 0.5pt, mono-text(fill: accent, nb(p.tags.join(" · "))))
   }

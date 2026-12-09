@@ -49,12 +49,12 @@ experience:
   - title: Senior Web Developer — Webtown
     meta: [Dec 2017 – Jul 2026, Budapest, Full-time]
     text: >-
-      Worked as a senior backend engineer on a portfolio of about a dozen client
-      applications built on PHP and Symfony, ranging from greenfield projects to
-      high-scale legacy platforms. Was responsible for architecture design,
+      Senior backend engineer on a portfolio of about a dozen client
+      applications built on PHP and Symfony, from greenfield projects to
+      high-scale legacy platforms. Responsible for architecture design,
       database schema planning, and modernizing existing codebases within an
-      agile team. Over time, complemented this with React and Flutter to bridge
-      development gaps when needed.
+      agile team. Added React and Flutter over time to bridge development gaps
+      when needed.
   - title: Web Developer / Web Software Engineer — Bemind
     meta: [Nov 2014 – Oct 2017 (2 yrs 11 mos), Veszprém, Internship → Full-time]
     text: >-
@@ -72,25 +72,26 @@ experience:
 
 projects:
   - title: Race Registration Platform
+    meta: [independent contract, since 2022]
     text: >-
-      A recurring custom contract running since 2022, expanding with new
-      business requirements every year. Covers the complete registration portal,
-      online payment integration, and backoffice support — native Symfony, with
-      a strong product-driven mindset and long-term architectural planning.
+      Grows with new business requirements every year. I built the
+      registration portal, the online payment integration and the backoffice.
+      Live for years and still changing, so long-term maintainability is part
+      of the design.
     tags: [PHP, Symfony, online payment]
   - title: Saudipedia — Enterprise Content Platform
+    meta: [client project]
     text: >-
       A multi-layered enterprise project: custom Ibexa DXP-based CMS development
       and migrating 30,000+ multilingual articles from an undocumented legacy
-      database dump, reconstructing the entire data structure and content
-      relationships from scratch. Also includes a React/Flutter-based mobile
-      companion app currently in beta.
+      database dump, reconstructing the data structure and content relationships
+      from scratch. Includes a React/Flutter mobile companion app (beta).
     tags: [PHP, Symfony, Ibexa DXP, n8n, React/Flutter (beta)]
   - title: Student Sports Performance Tracking Platform
+    meta: [university contract, modernized 2019]
     text: >-
       A student sports-performance tracking application originally written in
-      native PHP, later fully modernized under a dedicated contract —
-      systematically migrating and rewriting the legacy codebase into a modern
+      native PHP; I migrated and rewrote the legacy codebase into a modern
       Symfony architecture, ensuring data continuity and system stability.
     tags: [PHP, Symfony, Legacy Migration, Database Refactoring]
 

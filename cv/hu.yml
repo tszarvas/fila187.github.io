@@ -72,13 +72,15 @@ experience:
 
 projects:
   - title: Futóverseny nevezési platform
+    meta: [egyéni megbízás, 2022 óta]
     text: >-
-      2022 óta futó, visszatérő egyedi megbízás, amely minden évben új
-      igényekkel bővül. Magában foglalja a nevezési felületet, az online
-      fizetést és a backoffice-t — tiszta Symfony alapú fejlesztés, erős
-      termékszemlélettel és hosszú távú tervezéssel.
+      Évről évre új üzleti igényekkel bővül. Fejlesztettem a nevezési
+      felületet, az online fizetést és a háttérfolyamatokat támogató
+      backoffice-t. Évek óta élesben fut és folyamatosan változik, ezért a
+      hosszú távú karbantarthatóság a tervezés része.
     tags: [PHP, Symfony, online fizetés]
   - title: Saudipedia — Enterprise Content Platform
+    meta: [ügyfélprojekt]
     text: >-
       Többrétegű nagyvállalati projekt: egyedi Ibexa DXP-alapú CMS fejlesztése,
       valamint 30 000+ többnyelvű cikk migrálása dokumentáció nélküli
@@ -87,11 +89,11 @@ projects:
       app is készül.
     tags: [PHP, Symfony, Ibexa DXP, n8n, React/Flutter (béta)]
   - title: Hallgatói sportteljesítmény-nyilvántartó
+    meta: [egyetemi megbízás, modernizálás 2019]
     text: >-
-      Eredetileg natív PHP-ban írt sportteljesítmény-követő alkalmazás, egy
-      későbbi megbízás keretében modernizálva — a legacy kódbázist
-      átmigráltam és újraírtam modern Symfony architektúrára, garantálva az
-      adatok folytonosságát és a rendszer stabilitását.
+      Eredetileg natív PHP-ban írt sportteljesítmény-követő alkalmazás; a
+      legacy kódbázist átmigráltam és újraírtam modern Symfony architektúrára,
+      garantálva az adatok folytonosságát és a rendszer stabilitását.
     tags: [PHP, Symfony, Legacy Migration, Database Refactoring]
 
 education:

@@ -25,6 +25,7 @@ const hu = {
   'nav.experience': 'Tapasztalat',
   'nav.projects': 'Projektek',
   'nav.contact': 'Kapcsolat',
+  'whatIDo.title': 'Miben segítek',
   'hero.tagline':
     'Backend architekt mély PHP/Symfony gyökerekkel, React és Flutter szakértelemmel kiegészítve, hogy a teljes fejlesztési folyamatot végig tudjam vinni.',
   'cta.contact': 'kapcsolat()',
@@ -60,6 +61,7 @@ const en: Record<UiKey, string> = {
   'nav.experience': 'Experience',
   'nav.projects': 'Projects',
   'nav.contact': 'Contact',
+  'whatIDo.title': 'What I do',
   'hero.tagline':
     'Backend architect with deep roots in PHP/Symfony, complemented by React and Flutter expertise to drive entire development pipelines.',
   'cta.contact': 'contact()',
