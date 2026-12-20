@@ -32,6 +32,8 @@ skills:
     items: MySQL / MariaDB, Doctrine ORM
   - title: DevOps
     items: Docker, DDEV, Linux, Platform.sh / Upsun, GitLab CI/CD
+  - title: Kódminőség
+    items: Psalm, PHPStan, PHP CS Fixer
   - title: Egyéb
     items: Solr, Fastly, n8n, Figma (Dev Mode, design-to-code)
 

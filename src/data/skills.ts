@@ -55,6 +55,14 @@ export const skills: SkillGroup[] = [
     ],
   },
   {
+    title: { hu: 'Kódminőség', en: 'Code Quality' },
+    badges: [
+      { label: 'Psalm', core: true },
+      { label: 'PHPStan' },
+      { label: 'PHP CS Fixer' },
+    ],
+  },
+  {
     title: { hu: 'Egyéb', en: 'Other' },
     badges: [
       { label: 'Solr' },

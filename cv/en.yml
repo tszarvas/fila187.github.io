@@ -32,6 +32,8 @@ skills:
     items: MySQL / MariaDB, Doctrine ORM
   - title: DevOps
     items: Docker, DDEV, Linux, Platform.sh / Upsun, GitLab CI/CD
+  - title: Code Quality
+    items: Psalm, PHPStan, PHP CS Fixer
   - title: Other
     items: Solr, Fastly, n8n, Figma (Dev Mode, design-to-code)
 
