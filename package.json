@@ -13,8 +13,8 @@
     "cv": "typst compile --input lang=hu cv/cv.typ public/cv-szarvas-tamas-hu.pdf && typst compile --input lang=en cv/cv.typ public/cv-szarvas-tamas-en.pdf"
   },
   "dependencies": {
-    "@astrojs/sitemap": "^3.7.4",
-    "astro": "^7.4.4"
+    "@astrojs/sitemap": "^3.7.8",
+    "astro": "^7.5.2"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
